@@ -958,7 +958,7 @@ render_html(
     f"""
     <div class='hero-header'>
         <div>
-            <div class='hero-title'>Churn Analytics <span style='color:#FC8019;'>System</span></div>
+            <div class='hero-title' style='border-left:4px solid #FC8019; padding-left:12px;'>Churn Analytics System</div>
 <div class='hero-sub'>Telecom Customer Risk Scoring, Retention Simulation &amp; Batch Operations</div>
         </div>
         <div class='status-pill'>
