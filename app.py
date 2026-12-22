@@ -19,7 +19,7 @@ from sklearn.metrics import (
 # 1. Page Config & Dark-Mode SaaS Theme
 # ---------------------------------------------------------------------------
 st.set_page_config(
-    page_title="Telco Churn Command Center",
+    page_title= "Churn Analytics System",
     page_icon="📡",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -958,8 +958,8 @@ render_html(
     f"""
     <div class='hero-header'>
         <div>
-            <div class='hero-title'>📡 Telco Churn Command Center</div>
-            <div class='hero-sub'>Real-time customer risk scoring, counterfactual retention simulation &amp; batch operations</div>
+            <div class='hero-title'>Churn Analytics <span style='color:#FC8019;'>System</span></div>
+<div class='hero-sub'>Telecom Customer Risk Scoring, Retention Simulation &amp; Batch Operations</div>
         </div>
         <div class='status-pill'>
             <span class='live-dot'></span>
