@@ -1,0 +1,21 @@
+{
+  "selected_model": "Random Forest",
+  "selection_criterion": "Highest F1-Score (ROC-AUC tie-breaker)",
+  "num_cols": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "feature_count": 23,
+  "metrics": {
+    "Accuracy": 0.7733,
+    "Precision": 0.5562,
+    "Recall": 0.7273,
+    "F1-Score": 0.6304,
+    "ROC-AUC": 0.8341
+  },
+  "dataset_rows_cleaned": 7032,
+  "train_rows_original": 5625,
+  "train_rows_balanced": 8260,
+  "test_rows": 1407
+}
