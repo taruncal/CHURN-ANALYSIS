@@ -80,7 +80,7 @@ CHURN-ANALYSIS/
 
 3. **Launch the Streamlit app:**
    ```bash
-   streamlit run app.py
+  🚀 **(https://churn-analysis-hfzv3ra9z3zqoemj8k7rtr.streamlit.app/)**
    ```
 
 4. Open the local URL shown in your terminal (typically `http://localhost:8501`).
